@@ -1,4 +1,4 @@
-# review-code-simplicity
+# Code Simplicity Review Skill
 
 A code review skill for Claude Code and Codex. It finds redundant checks, overengineering, reinvented helpers, overlong lines, and bugs hidden by complexity, and asks for evidence behind every finding. It does not change your code unless you ask for fixes.
 
