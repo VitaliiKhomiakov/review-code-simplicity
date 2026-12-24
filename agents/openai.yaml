@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Simplicity Review"
+  short_description: "Readability, redundant checks, overengineering, long lines"
+  default_prompt: "Use $review-code-simplicity to review new and changed files: find overengineering, unnecessary checks, and readability problems; do not change the code."
